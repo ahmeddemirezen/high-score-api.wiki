@@ -1,4 +1,4 @@
-# High Score API
+# High Score API Documentation
 
 ## Home
 
@@ -104,7 +104,7 @@ Url root of the api. It can be change from the conf.json file.
     bool:"debug"
 
 ## Feed
-🔒`Debug Mode Required`
+🐛 `Debug Mode Required`
 
 #### Request
 `POST` -> `{route}/feed`
