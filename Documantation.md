@@ -11,7 +11,7 @@
 `<h1>Welcome to the {app-name}!</h1><p>{description}</p><div><span>Version: {version}</span></br><span>Author: {author}</span></br><span>License: {license}</span></br><a href='{website}'>For more detail...</a></div>`
 
 ## Get Configuration
-:tw-1f512:`Auth Required`
+🔒`Auth Required`
 
 #### Request
 `GET` -> `{route}/configs`
@@ -52,7 +52,7 @@ Url root of the api. It can be change from the conf.json file.
 	bool:"debug"
 
 ## Get High Scores
-:tw-1f512:`Auth Required`
+🔒`Auth Required`
 
 #### Request
 `GET` -> `{route}/highscores`
@@ -71,7 +71,7 @@ Url root of the api. It can be change from the conf.json file.
         int:"score_date"
 
 ## Wipe Database
-:tw-1f512:`Auth Required`
+🔒`Auth Required`
 
 #### Request
 `DELETE` -> `{route}/wipe`
@@ -104,7 +104,7 @@ Url root of the api. It can be change from the conf.json file.
     bool:"debug"
 
 ## Feed
-:tw-1f512:`Debug Mode Required`
+🔒`Debug Mode Required`
 
 #### Request
 `POST` -> `{route}/feed`
@@ -126,7 +126,7 @@ Url root of the api. It can be change from the conf.json file.
 	string:"error"
 
 ## Get Users
-:tw-1f512:`Auth Required`
+🔒`Auth Required`
 
 #### Request
 `GET` -> `{route}/users`
@@ -147,7 +147,7 @@ Url root of the api. It can be change from the conf.json file.
         string:"last_ip"
 
 ## Post User
-:tw-1f512:`Auth Required`
+🔒`Auth Required`
 
 #### Request
 `POST` -> `{route}/users`
@@ -169,7 +169,7 @@ Url root of the api. It can be change from the conf.json file.
     string:"error"
 
 ## Get User
-:tw-1f512:`Auth Required`
+🔒`Auth Required`
 
 #### Request
 `GET` -> `{route}/users/{username}`
@@ -192,7 +192,7 @@ Url root of the api. It can be change from the conf.json file.
     string:"error"
 
 ## Update User Last Login
-:tw-1f512:`Auth Required`
+🔒`Auth Required`
 
 #### Request
 `PUT` -> `{route}/users/{username}`
@@ -211,7 +211,7 @@ Url root of the api. It can be change from the conf.json file.
     string:"error"
 
 ## Get User Scores
-:tw-1f512:`Auth Required`
+🔒`Auth Required`
 
 #### Request
 `GET` -> `{route}/users/{username}/scores`
@@ -234,7 +234,7 @@ Url root of the api. It can be change from the conf.json file.
     string:"error"
 
 ## Post User Score
-:tw-1f512:`Auth Required`
+🔒`Auth Required`
 
 #### Request
 `POST` -> `{route}/users/{username}/scores`
